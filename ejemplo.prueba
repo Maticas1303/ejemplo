@@ -1,1 +1,5 @@
 print("Esto es un ejemplo")
+
+suma = 2 + 2
+
+print(suma)
